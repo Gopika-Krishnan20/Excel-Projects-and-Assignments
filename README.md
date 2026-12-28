@@ -64,4 +64,4 @@ An interactive dashboard built on **synthetic** patient insurance data (patient 
 
 ## 👤 Author
 
-**GitHub:**
+**GitHub:**Gopika-Krishnan20* [GitHub](https://github.com/Gopika-Krishnan20)
